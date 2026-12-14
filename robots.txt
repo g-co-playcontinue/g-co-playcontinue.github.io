@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://g-co-playcontinue.github.io/sitemap.xml
